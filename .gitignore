@@ -1,0 +1,9 @@
+# Secrets
+.env
+
+# Heavy local model files
+model/model.safetensors
+# Python artifacts
+__pycache__/
+venv/
+*.pyc
